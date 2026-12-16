@@ -2,7 +2,7 @@
 <!--
   Hello. If you are reading this, you opened the hood.
   There is no framework here and no build step: one stylesheet, three small scripts,
-  two typefaces, all served from this domain. Nothing is watching you read.
+  three typefaces, all served from this domain. Nothing is watching you read.
 -->
 <html lang="en">
 <head>
@@ -12,8 +12,9 @@
 <meta name="description" content="Four people I have watched up close who are, in my reading, badly underpriced by everyone who hasn&#x27;t met them.">
 <link rel="canonical" href="https://aniketvinchurkar.com/essays/people.html">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=1">
+<link rel="preload" href="/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/ebgaramond.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=2">
 <script src="/assets/sky.js?v=1"></script>
 <link rel="alternate" type="application/rss+xml" title="Aniket Vinchurkar" href="https://aniketvinchurkar.com/feed.xml">
 <meta property="og:type" content="article">
@@ -48,6 +49,8 @@
 <div class="progress" aria-hidden="true"></div>
 <header class="top">
   <a class="mark" href="/">Aniket Vinchurkar</a>
+  <div class="right">
+  <nav class="nav" aria-label="Sections"><a href="/#built">Built</a><a href="/#written">Written</a><a href="/#bets">Bets</a></nav>
   <div class="sky">
     <svg class="arc" viewBox="0 0 120 44" aria-hidden="true">
       <path class="path" d="M10 38 A50 32 0 0 1 110 38"/>
@@ -57,6 +60,7 @@
     </svg>
     <span class="clock"><span class="city">Mumbai </span><time id="clock"></time></span>
     <button class="skybtn" type="button">sky: live</button>
+  </div>
   </div>
 </header>
 

@@ -2,7 +2,7 @@
 <!--
   Hello. If you are reading this, you opened the hood.
   There is no framework here and no build step: one stylesheet, three small scripts,
-  two typefaces, all served from this domain. Nothing is watching you read.
+  three typefaces, all served from this domain. Nothing is watching you read.
 -->
 <html lang="en">
 <head>
@@ -12,8 +12,9 @@
 <meta name="description" content="How this site is made, why the sky changes, and whose ideas it borrows.">
 <link rel="canonical" href="https://aniketvinchurkar.com/colophon.html">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=1">
+<link rel="preload" href="/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/ebgaramond.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=2">
 <script src="/assets/sky.js?v=1"></script>
 <link rel="alternate" type="application/rss+xml" title="Aniket Vinchurkar" href="https://aniketvinchurkar.com/feed.xml">
 <meta property="og:type" content="website">
@@ -32,6 +33,8 @@
 <div class="progress" aria-hidden="true"></div>
 <header class="top">
   <a class="mark" href="/">Aniket Vinchurkar</a>
+  <div class="right">
+  <nav class="nav" aria-label="Sections"><a href="/#built">Built</a><a href="/#written">Written</a><a href="/#bets">Bets</a></nav>
   <div class="sky">
     <svg class="arc" viewBox="0 0 120 44" aria-hidden="true">
       <path class="path" d="M10 38 A50 32 0 0 1 110 38"/>
@@ -41,6 +44,7 @@
     </svg>
     <span class="clock"><span class="city">Mumbai </span><time id="clock"></time></span>
     <button class="skybtn" type="button">sky: live</button>
+  </div>
   </div>
 </header>
 
@@ -62,11 +66,11 @@
 
   <h2>The sky</h2>
   <p>
-    The colours are not a theme. The page is lit by the actual sky over Mumbai. A few lines of
-    arithmetic work out today&rsquo;s sunrise and sunset from the date, and the page moves
-    through four states: dawn, day, dusk and night. The small arc in the top corner shows
-    where the sun, or the moon, is right now. Visit at eleven at night my time and the lights
-    are low and there are stars; visit at seven in the morning and it is peach.
+    The page is lit by the actual sky over Mumbai. A few lines of arithmetic work out
+    today&rsquo;s sunrise and sunset from the date, and the page follows: light while the sun
+    is up, dark once it has set. The small arc in the top corner shows where the sun, or the
+    moon, is right now. Visit at eleven at night my time and the lights are off; visit at
+    eleven in the morning and it is paper.
   </p>
   <p>
     If you would rather not read in my weather, the button next to the clock overrides it.
@@ -84,7 +88,7 @@
     <li><strong>No framework and no build step.</strong> One stylesheet and three small scripts. View source; it was written to be read.</li>
     <li><strong>Nothing loads from anywhere else.</strong> No analytics, no cookies, no embeds. The fonts are served from this domain too.</li>
     <li><strong>It works with JavaScript off.</strong> You lose the sky and the typing; you keep every word.</li>
-    <li><strong>Type.</strong> <em>Fraunces</em>, by Undercase Type, for everything you read, and <em>JetBrains Mono</em> for the small print. Both are open source.</li>
+    <li><strong>Type.</strong> <em>Montserrat</em> for headings, <em>EB Garamond</em> for everything you read, and <em>IBM Plex Mono</em> for the small print. All three are open source.</li>
     <li><strong>A feed you control.</strong> There is <a href="/feed.xml">RSS</a>, which is the one kind of feed I approve of.</li>
   </ul>
 

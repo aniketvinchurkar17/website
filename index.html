@@ -2,7 +2,7 @@
 <!--
   Hello. If you are reading this, you opened the hood.
   There is no framework here and no build step: one stylesheet, three small scripts,
-  two typefaces, all served from this domain. Nothing is watching you read.
+  three typefaces, all served from this domain. Nothing is watching you read.
 -->
 <html lang="en">
 <head>
@@ -12,8 +12,9 @@
 <meta name="description" content="Things I&#x27;ve built, essays on how Indian markets actually price things, and the bets I&#x27;d make. A quiet corner, off the feed.">
 <link rel="canonical" href="https://aniketvinchurkar.com/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=1">
+<link rel="preload" href="/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/ebgaramond.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=2">
 <script src="/assets/sky.js?v=1"></script>
 <link rel="alternate" type="application/rss+xml" title="Aniket Vinchurkar" href="https://aniketvinchurkar.com/feed.xml">
 <meta property="og:type" content="website">
@@ -55,6 +56,8 @@
 <body>
 <header class="top">
   <a class="mark" href="/">Aniket Vinchurkar</a>
+  <div class="right">
+  <nav class="nav" aria-label="Sections"><a href="/#built">Built</a><a href="/#written">Written</a><a href="/#bets">Bets</a></nav>
   <div class="sky">
     <svg class="arc" viewBox="0 0 120 44" aria-hidden="true">
       <path class="path" d="M10 38 A50 32 0 0 1 110 38"/>
@@ -65,36 +68,40 @@
     <span class="clock"><span class="city">Mumbai </span><time id="clock"></time></span>
     <button class="skybtn" type="button">sky: live</button>
   </div>
+  </div>
 </header>
 
 <main>
-  <h1 class="vh">Aniket Vinchurkar</h1>
   <div class="wrap">
-  <section class="typer" data-typer data-autofocus>
-    <span class="label"><b>A line of mine.</b> Type it, or just read it.</span>
-    <p class="line"><span class="no-js-line">PPP is not a fact about a country. It is a fact about a basket.</span></p>
-    <input class="typer-input" type="text" autocomplete="off" autocorrect="off" autocapitalize="off"
-           spellcheck="false" aria-label="Type the line shown above">
-    <div class="typer-foot"><span class="src">from <a href="/essays/gen-z-ppp.html">PPP Is Not a Fact About a Country</a></span></div>
-  </section>
-
-  <section class="letter">
+  <section class="hero">
+    <div class="copy">
+      <h1><span class="pre">Hello, I&rsquo;m</span><span class="big"><mark>Aniket</mark> Vinchurkar</span></h1>
+      <p class="hello">You&rsquo;ve wandered off the feed.</p>
+      <p>
+        Whatever sent you here, nothing on this page is trying to keep you. It is just where I
+        put things. I&rsquo;m Aniket. By day I work in the Founder&rsquo;s Office at PhiCommerce,
+        a payments company; before that, CashFlo and BCG.
+      </p>
+      <p>
+        On the side I build small tools to get the numbers nobody would give me straight, and
+        then I write down what the numbers said. All of it is below. Start anywhere, leave
+        whenever.
+      </p>
+      <p class="sig">&mdash; Aniket</p>
+      <p class="cta"><a class="btn solid" href="#built">Things I built</a><a class="btn ghost" href="#write">Write to me</a></p>
+    </div>
     <figure class="photo">
       <img src="/portrait.jpg" width="400" height="400" alt="Aniket Vinchurkar">
       <figcaption>Aniket &middot; Mumbai</figcaption>
     </figure>
-    <p class="hello">Hello. You&rsquo;ve wandered off the feed.</p>
-    <p>
-      Whatever sent you here, nothing on this page is trying to keep you. It is just where I
-      put things. I&rsquo;m Aniket. By day I work in the Founder&rsquo;s Office at PhiCommerce,
-      a payments company; before that, CashFlo and BCG.
-    </p>
-    <p>
-      On the side I build small tools to get the numbers nobody would give me straight, and
-      then I write down what the numbers said. All of it is below. Start anywhere, leave
-      whenever.
-    </p>
-    <p class="sig">&mdash; Aniket</p>
+  </section>
+
+  <section class="typer" data-typer data-autofocus>
+    <span class="label"><b>A line of mine.</b><span class="label-rest">Type it, or just read it.</span></span>
+    <p class="line"><span class="no-js-line">PPP is not a fact about a country. It is a fact about a basket.</span></p>
+    <input class="typer-input" type="text" autocomplete="off" autocorrect="off" autocapitalize="off"
+           spellcheck="false" aria-label="Type the line shown above">
+    <div class="typer-foot"><span class="src">from <a href="/essays/gen-z-ppp.html">PPP Is Not a Fact About a Country</a></span></div>
   </section>
 
   <section class="shelf" id="built">
